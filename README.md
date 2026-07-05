@@ -1,2 +1,2 @@
 # SYSTEM-INFO
-SYSTEM-INFO is a software that can detect all hardware information on a computer.
+SYSTEM-INFOは、コンピュータ上のすべてのハードウェア情報を検出できるソフトウェアです。
